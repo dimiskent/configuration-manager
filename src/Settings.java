@@ -4,7 +4,6 @@ public class Settings implements Serializable {
     private String theme, language;
     private int volume;
     private final String fileName;
-    private final File file;
 
     public int getVolume() {
         return volume;
@@ -34,7 +33,6 @@ public class Settings implements Serializable {
         this.theme = theme;
         this.language = language;
         this.fileName = fileName.isEmpty() ? "settings.ser" : fileName;
-        file = new File(fileName);
         setVolume(volume);
     }
     public void save() {
